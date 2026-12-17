@@ -1,0 +1,13 @@
+[2026-12-16T20:09:58.766+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: hh_vacancies_etl.load_staging scheduled__2026-12-15T03:00:00+00:00 [queued]>
+[2026-12-16T20:09:58.783+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: hh_vacancies_etl.load_staging scheduled__2026-12-15T03:00:00+00:00 [queued]>
+[2026-12-16T20:09:58.785+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 4
+[2026-12-16T20:09:58.802+0000] {taskinstance.py:1382} INFO - Executing <Task(_PythonDecoratedOperator): load_staging> on 2026-12-15 03:00:00+00:00
+[2026-12-16T20:09:58.807+0000] {standard_task_runner.py:57} INFO - Started process 263 to run task
+[2026-12-16T20:09:58.810+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'hh_vacancies_etl', 'load_staging', 'scheduled__2026-12-15T03:00:00+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/hh_vacancies_etl.py', '--cfg-path', '/tmp/tmpgjb2_46j']
+[2026-12-16T20:09:58.815+0000] {standard_task_runner.py:85} INFO - Job 9: Subtask load_staging
+[2026-12-16T20:09:58.869+0000] {task_command.py:416} INFO - Running <TaskInstance: hh_vacancies_etl.load_staging scheduled__2026-12-15T03:00:00+00:00 [running]> on host 617dbd984ea7
+[2026-12-16T20:09:58.956+0000] {taskinstance.py:1662} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineering' AIRFLOW_CTX_DAG_ID='hh_vacancies_etl' AIRFLOW_CTX_TASK_ID='load_staging' AIRFLOW_CTX_EXECUTION_DATE='2026-12-15T03:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-12-15T03:00:00+00:00'
+[2026-12-16T20:09:58.959+0000] {python.py:194} INFO - Done. Returned value was: staging loaded
+[2026-12-16T20:09:58.983+0000] {taskinstance.py:1400} INFO - Marking task as SUCCESS. dag_id=hh_vacancies_etl, task_id=load_staging, execution_date=20261215T030000, start_date=20261216T200958, end_date=20261216T200958
+[2026-12-16T20:09:59.025+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2026-12-16T20:09:59.071+0000] {taskinstance.py:2778} INFO - 1 downstream tasks scheduled from follow-on schedule check
